@@ -47,11 +47,16 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": `${person.siteUrl}/#person`,
   name: person.name,
+  alternateName: ["Chris Shibeshi", "Christian Shibeshi Seattle"],
   url: person.siteUrl,
+  mainEntityOfPage: person.siteUrl,
   jobTitle: "Power Platform Subject Matter Expert",
-  address: { "@type": "PostalAddress", addressLocality: "Seattle", addressRegion: "WA" },
-  sameAs: [person.linkedin],
+  disambiguatingDescription:
+    "Microsoft Power Platform SME and Copilot Studio agentic developer based in Seattle, Washington; nine years delivering Power Apps, Power Automate and SharePoint solutions in telecom, aerospace and banking.",
+  address: { "@type": "PostalAddress", addressLocality: "Seattle", addressRegion: "WA", addressCountry: "US" },
+  sameAs: [person.linkedin, "https://github.com/Christianshibeshi91"],
   knowsAbout: seoKeywords,
   worksFor: { "@type": "Organization", name: "Independent Consulting" },
 };

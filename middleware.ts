@@ -33,6 +33,7 @@ const MAINTENANCE_HTML = `<!doctype html>
 </html>`;
 
 export function middleware() {
+  if (process.env.MAINTENANCE !== "1") return NextResponse.next();
   return new NextResponse(MAINTENANCE_HTML, {
     status: 503,
     headers: {
