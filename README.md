@@ -1,6 +1,6 @@
 # Christian Shibeshi — Personal Brand Website
 
-Live at **https://christianshibeshi.com** · LinkedIn **https://www.linkedin.com/in/christian-shibeshi-0ab64b376**
+Live at **https://christian-shibeshi.vercel.app** · LinkedIn **https://www.linkedin.com/in/christian-shibeshi-0ab64b376**
 
 Christian Shibeshi is a Power Platform Subject Matter Expert and Copilot Studio agentic developer in Seattle, Washington, with nine years building Microsoft-stack compliance and automation systems for AT&T, Boeing, WSECU and City National Bank — GRC compliance platforms, loan-approval automation, aerospace safety incident reporting, tenant governance and executive analytics.
 
